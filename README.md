@@ -20,6 +20,7 @@ I build production web systems for businesses and educational institutions — 7
 - 🛒 **BD Bell** — WooCommerce store · [bdbell.com](https://bdbell.com/)
 - 🛒 **BD Family Shop** — online shopping store · [bdfamilyshop.com](https://bdfamilyshop.com/)
 - 🎨 **Best Painting SG** — Singapore painting business website + Google Ads · [bestpaintingsg.com](https://bestpaintingsg.com/)
+- 🏠 **Unique Interiors Design Singapore** — renovation contractor website + social media management · [uniqueidsg.com](https://uniqueidsg.com/)
 - 🌱 **SR Seeds Company** — agricultural service website · [srseedcompany.com](https://srseedcompany.com/)
 - 🔬 **ABCD Laboratory, Bangladesh** — laboratory website (since 2020) · [abcdlabbd.org](https://abcdlabbd.org/)
 
