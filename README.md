@@ -11,6 +11,18 @@ I build production web systems for businesses and educational institutions — 7
 - 🔌 **Plugin author** — BanglaBlocks and BD WooCommerce plugins (COD Suite, Payment Gateway, Bangla Invoice)
 - 📈 **Growth work** — Google Ads management for a Singapore service business (CPA-optimised lead generation)
 
+## Selected client work
+
+- 🎓 **Times University Bangladesh** — result management system (1,500+ students, live since 2019) · [results.timesuniversitybd.com](https://results.timesuniversitybd.com/login.php)
+- 🎓 **Future Technical Training Institute** — student result portal · [results.futuretraining.edu.bd](https://results.futuretraining.edu.bd/)
+- 🎓 **Karabi Technical Training Centre** — website + result management · [karabittc.com](https://karabittc.com/)
+- 🛒 **Sumu's Dream** — multi-branch e-commerce (POS + online store) · [sumusdream.shop](https://sumusdream.shop/)
+- 🛒 **BD Bell** — WooCommerce store · [bdbell.com](https://bdbell.com/)
+- 🛒 **BD Family Shop** — online shopping store · [bdfamilyshop.com](https://bdfamilyshop.com/)
+- 🎨 **Best Painting SG** — Singapore painting business website + Google Ads · [bestpaintingsg.com](https://bestpaintingsg.com/)
+- 🌱 **SR Seeds Company** — agricultural service website · [srseedcompany.com](https://srseedcompany.com/)
+- 🔬 **ABCD Laboratory, Bangladesh** — laboratory website (since 2020) · [abcdlabbd.org](https://abcdlabbd.org/)
+
 ## Stack
 
 PHP · Laravel · WordPress · WooCommerce · JavaScript · React · Next.js · MySQL
