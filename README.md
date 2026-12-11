@@ -19,6 +19,7 @@ I build production web systems for businesses and educational institutions — 7
 - 🛒 **Sumu's Dream** — multi-branch e-commerce (POS + online store) · [sumusdream.shop](https://sumusdream.shop/)
 - 🛒 **BD Bell** — WooCommerce store · [bdbell.com](https://bdbell.com/)
 - 🛒 **BD Family Shop** — online shopping store · [bdfamilyshop.com](https://bdfamilyshop.com/)
+- 🖥️ **HostLive24** — hosting company WHMCS setup & management (international client) · [hostlive24.com](https://hostlive24.com/)
 - 🎨 **Best Painting SG** — Singapore painting business website + Google Ads · [bestpaintingsg.com](https://bestpaintingsg.com/)
 - 🏠 **Unique Interiors Design Singapore** — renovation contractor website + social media management · [uniqueidsg.com](https://uniqueidsg.com/)
 - 🌱 **SR Seeds Company** — agricultural service website · [srseedcompany.com](https://srseedcompany.com/)
