@@ -17,6 +17,7 @@ I build production web systems for businesses and educational institutions — 7
 - 🎓 **Future Technical Training Institute** — student result portal · [results.futuretraining.edu.bd](https://results.futuretraining.edu.bd/)
 - 🎓 **Karabi Technical Training Centre** — website + result management · [karabittc.com](https://karabittc.com/)
 - 🎓 **J.M. Model Teachers Training College** — institution website · [jmmodelttc.edu.bd](https://jmmodelttc.edu.bd/)
+- 🎓 **Faridpur IELTS Center** — IELTS preparation centre website (client since 2023) · [faridpurieltscenter.com](https://faridpurieltscenter.com/)
 - 🛒 **Sumu's Dream** — multi-branch e-commerce (POS + online store) · [sumusdream.shop](https://sumusdream.shop/)
 - 🛒 **BD Bell** — WooCommerce store · [bdbell.com](https://bdbell.com/)
 - 🛒 **BD Family Shop** — online shopping store · [bdfamilyshop.com](https://bdfamilyshop.com/)
