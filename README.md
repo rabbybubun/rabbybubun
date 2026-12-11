@@ -25,6 +25,7 @@ I build production web systems for businesses and educational institutions — 7
 - 🎨 **Best Painting SG** — Singapore painting business website + Google Ads · [bestpaintingsg.com](https://bestpaintingsg.com/)
 - 🏠 **Unique Interiors Design Singapore** — renovation contractor website + social media management · [uniqueidsg.com](https://uniqueidsg.com/)
 - 🌱 **SR Seeds Company** — agricultural service website · [srseedcompany.com](https://srseedcompany.com/)
+- 🧾 **Shop POS & Inventory Software** — custom PHP/MySQL point-of-sale and inventory system for a retail shop · [shop4.msfazlerabbiali.com](https://shop4.msfazlerabbiali.com/dashboard)
 - 💊 **Fatema Medical Hall** — pharmacy management system + website · [fatemamedicalhall.com](https://fatemamedicalhall.com/)
 - 🔬 **ABCD Laboratory, Bangladesh** — laboratory website (since 2020) · [abcdlabbd.org](https://abcdlabbd.org/)
 
